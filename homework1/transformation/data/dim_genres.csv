@@ -1,0 +1,35 @@
+genre_id,genre_name,genre_category
+0,Unknown,Unknown
+1,Casual,Casual & Family
+2,Indie,Independent
+3,Action,Core Gaming
+4,Adventure,Core Gaming
+5,RPG,Core Gaming
+6,Strategy,Core Gaming
+7,Early Access,Meta / Tags
+8,Simulation,Specialty
+9,Racing,Specialty
+10,Massively Multiplayer,Online/MMO
+11,Sports,Specialty
+12,Free To Play,Meta / Tags
+13,Design & Illustration,Software & Utilities
+14,Photo Editing,Software & Utilities
+15,Utilities,Software & Utilities
+16,Video Production,Software & Utilities
+17,Game Development,Software & Utilities
+18,Animation & Modeling,Software & Utilities
+19,Audio Production,Software & Utilities
+20,Software Training,Software & Utilities
+21,Web Publishing,Software & Utilities
+22,Education,Software & Utilities
+23,Accounting,Software & Utilities
+24,Violent,Mature Content
+25,Gore,Mature Content
+26,Sexual Content,Mature Content
+27,Nudity,Mature Content
+28,Movie,Video & Media
+29,Documentary,Video & Media
+30,Episodic,Video & Media
+31,Short,Video & Media
+32,Tutorial,Video & Media
+33,360 Video,Video & Media

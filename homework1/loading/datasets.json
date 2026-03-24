@@ -1,0 +1,6 @@
+{
+  "dim_locations": "transformation/data/dim_locations.csv",
+  "dim_developers": "transformation/data/dim_developers.csv",
+  "dim_genres": "transformation/data/dim_genres.csv",
+  "fact_games": "transformation/data/fact_games.csv"
+}

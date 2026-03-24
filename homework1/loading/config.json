@@ -1,0 +1,7 @@
+{
+    "host": "webik.ms.mff.cuni.cz",
+    "database": "ndbi046", 
+    "user": "your_username",
+    "password": "your_password",
+    "port": "5432"
+}

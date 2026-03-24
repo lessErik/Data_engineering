@@ -1,0 +1,5 @@
+{
+    "gameDevelopers": "https://en.wikipedia.org/wiki/List_of_video_game_developers",
+    "gameStatistics": "srgiomanhes/steam-games-dataset-2025/steam_games.csv",
+    "playerActivity": "https://steamspy.com/api.php?request=all"
+}

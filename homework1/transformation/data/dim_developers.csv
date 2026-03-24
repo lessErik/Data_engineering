@@ -1,0 +1,731 @@
+developer_id,developer_name,est_year,location_id
+0,Unknown,0,0
+1,0verflow,1997,0
+2,11 Bit Studios,2010,2
+3,1C Company,1991,0
+4,1-Up Studio,2000,0
+5,2K Czech,1997,0
+6,2K,2005,5
+7,38 Studios,2006,6
+8,3D Realms,1987,7
+9,42 Entertainment,1993,8
+10,4A Games,2005,0
+11,5th Cell,2003,10
+12,989 Studios,1995,11
+13,Acclaim Entertainment,1987,12
+14,Acclaim Studios Austin,1991,13
+15,Accolade,1984,14
+16,Access Games,2002,0
+17,Access Software,1982,16
+18,ACE Team,2007,0
+19,Acquire,1994,0
+20,Action Forms,1995,0
+21,Active Gaming Media,2006,0
+22,Activision,1979,20
+23,AdHoc Studio,2018,21
+24,Adventure Soft,1992,22
+25,Akella,1995,0
+26,Alfa System,1988,0
+27,AlphaDream,2000,0
+28,Amazon Games,2012,24
+29,Animation Magic,1991,25
+30,"Amazon Game Studios, Orange County (formerly Double Helix Games)",2007,26
+31,Ambrella,1996,0
+32,Ancient,1990,0
+33,Anino,2001,0
+34,Ankama,2001,0
+35,Appy Entertainment,2008,30
+36,AQ Interactive,2005,0
+37,Aquria,2002,31
+38,Arc System Works,1988,0
+39,Arcane Kids,2010,21
+40,Arcen Games,2009,33
+41,Arkane Studios,1999,0
+42,Arkedo Studio,2006,0
+43,ArenaNet,2000,10
+44,Arika,1995,0
+45,Arrowhead Game Studios,2008,0
+46,Arkadium,2001,37
+47,Artech Digital Entertainment,1982,38
+48,Artdink,1986,0
+49,ArtePiazza,1989,0
+50,Artificial Studios,2001,40
+51,Artoon,1999,0
+52,Arzest,2010,0
+53,Ascaron,1989,0
+54,Asobo Studio,2002,0
+55,Aspyr,1996,43
+56,Atelier 801,2011,44
+57,Atari Interactive (formerly Hasbro Interactive),1995,45
+58,Atlus,1986,0
+59,Attic Entertainment Software,1990,0
+60,Audiogenic,1985,47
+61,Avalanche Studios Group,2003,0
+62,Aventurine SA,2002,0
+63,Bandai Namco EntertainmentBandai Namco Studios,1955,0
+64,Bandai Namco Forge Digitals,1994,0
+65,Bauhaus Entertainment,2006,0
+66,Beamdog,2009,51
+67,Beenox,2000,52
+68,Behaviour Interactive,1992,53
+69,Behaviour Santiago,2002,0
+70,Bend Studio,1993,54
+71,Bethesda Game Studios,2001,55
+72,Big Ant Studios,2000,0
+73,Big Blue Bubble,2004,57
+74,Big Finish Games,2007,16
+75,Big Huge Games,2000,58
+76,BioWare,1995,51
+77,The Bitmap Brothers,1987,59
+78,Best Way,1991,0
+79,Bits Studios,1991,59
+80,Bizarre Creations,1994,61
+81,Black Forest Games,2012,0
+82,Black Isle Studios,1996,63
+83,Black Rock Studio,1998,64
+84,Blitz Games Studios,1990,65
+85,Blizzard Entertainment,1991,26
+86,Bloober Team,2008,66
+87,Bluepoint Games,2006,43
+88,Blue Fang Games,1998,67
+89,Blue Tongue Entertainment,1995,68
+90,Bluehole Studio,2007,0
+91,Bohemia Interactive,1999,0
+92,Boss Fight Entertainment,2013,71
+93,Boss Key Productions,2014,72
+94,BreakAway Games,1998,73
+95,Broderbund,1980,74
+96,Budcat Creations,2000,75
+97,Bugbear Entertainment,2000,0
+98,Bullfrog Productions,1987,77
+99,Bungie,1991,10
+100,Camelot Software Planning,1990,0
+101,Capcom,1979,0
+102,Capcom Vancouver,2005,78
+103,Carbine Studios,2005,79
+104,Cattle Call,1998,0
+105,Cauldron,1996,0
+106,Cave,1994,0
+107,Cavia,2000,0
+108,CCP Games,1997,0
+109,CD Projekt Red,2002,2
+110,Certain Affinity,2006,43
+111,Chair Entertainment,2005,16
+112,Chunsoft,1984,0
+113,CI Games,2002,2
+114,Cing,1999,0
+115,Clap Hanz,1998,0
+116,Climax Entertainment,1990,0
+117,Climax Studios,1988,84
+118,Clover Studio,2004,0
+119,Codemasters,1985,85
+120,Coffee Stain Studios,2010,0
+121,Cohort Studios,2006,87
+122,Coktel Vision,1985,0
+123,Colossal Order,2009,0
+124,Compile Heart,2006,0
+125,Compulsion Games,2009,53
+126,Com2uS,1998,0
+127,Com2uS Holdings (formerly Gamevil),2000,0
+128,Core Design,1988,90
+129,Crafts & Meister,2004,0
+130,Crawfish Interactive,1997,91
+131,Creat Studios,1990,92
+132,Creative Assembly,1987,93
+133,Creatures Inc.,1995,0
+134,Criterion Games,1993,77
+135,Croteam,1993,0
+136,Cryo Interactive,1992,0
+137,Culture Brain Excel,1980,0
+138,Crea-Tech,1988,0
+139,Cryptic Studios,2000,95
+140,Crystal Dynamics,1992,96
+141,Crytek,1999,0
+142,Crytek UK,1999,98
+143,Cyan Worlds,1987,99
+144,Cyanide,2000,0
+145,CyberConnect2,1996,0
+146,Cyberlore Studios (Blueline Simulations[12]),1992,101
+147,CyberStep,2000,0
+148,Cygames,2011,0
+149,Daedalic Entertainment,2007,0
+150,Dambuster Studios,2014,98
+151,Danger Close Games,1995,21
+152,Daybreak Game Company,1997,103
+153,Deadline Games,1996,0
+154,Deck13,2001,0
+155,Demiurge Studios,2002,105
+156,DeNA,1999,0
+157,Dhruva Interactive,1997,0
+158,Die Gute Fabrik,2006,0
+159,Digital Extremes,1993,57
+160,Digital Eclipse,1992,107
+161,Digital Happiness,2013,108
+162,Digital Reality,1991,0
+163,Dimps,2000,0
+164,Disney Interactive Studios,1988,110
+165,Don Bluth Entertainment (formerly Sullivan Bluth Studios),1979,0
+166,Don't Nod,2008,0
+167,Dotemu,2007,0
+168,Double Fine,2000,112
+169,Dovetail Games,2008,113
+170,The Dovetail Group,1984,0
+171,Dr. Panda,2011,0
+172,Dynamix,1984,74
+173,EA Black Box,1998,0
+174,EA Digital Illusions (EA DICE),1992,0
+175,EA Gothenburg,2011,0
+176,EA Phenomic,1997,0
+177,EA Salt Lake,1992,16
+178,"EA Tiburon (formerly EA Orlando, Tiburon Entertainment)",1994,119
+179,EA Vancouver (formerly Distinctive Software),1982,78
+180,Eagle Dynamics,1991,0
+181,Eat Sleep Play,2007,16
+182,Eko Software,1999,0
+183,Egosoft,1988,0
+184,Eden Games,1998,0
+185,Eidos-Montréal,2007,53
+186,Eighting,1993,0
+187,Electronic Arts,1982,96
+188,Elemental Games,1999,0
+189,Elite Systems,1984,123
+190,Engine Software,1995,0
+191,Ensemble Studios,1995,125
+192,Epic Games,1991,126
+193,Epics,1987,0
+194,Epicenter Studios,2007,127
+195,ESA (formerly Softmax),1994,0
+196,Eric Barone,2012,0
+197,Epyx,1978,112
+198,Étranges Libellules,1994,0
+199,Eugen Systems,2000,0
+200,Eurocom,1988,90
+201,Evolution Studios,1999,129
+202,Examu,2007,0
+203,Eyedentity Games,2007,0
+204,Facepunch Studios,2009,130
+205,FASA Studio,1994,131
+206,Fatshark,2008,0
+207,feelplus,1992,0
+208,Felistella,2010,0
+209,Firaxis Games,1996,133
+210,Firefly Studios,1999,59
+211,Firesprite,2012,61
+212,First Star Software,1982,134
+213,Flagship Studios,2003,112
+214,Flight-Plan,1989,0
+215,Flying Wild Hog,2009,0
+216,Focus Entertainment,1996,0
+217,Foundation 9 Entertainment,1992,107
+218,Fox Digital Entertainment,2002,21
+219,FoxNext,2017,21
+220,Frictional Games,2001,0
+221,Frogwares,2000,0
+222,Frog City Software,1994,112
+223,FromSoftware,1986,0
+224,Frontier Developments,1994,137
+225,Frozenbyte,2001,0
+226,FTL Games,1982,103
+227,Fun Labs,1999,0
+228,Funcom,1993,0
+229,FuRyu,2007,0
+230,Futuremark,1997,0
+231,Gaijin Entertainment,2002,0
+232,Game Arts,1985,0
+233,Game Freak,1989,0
+234,Game Studio,1985,0
+235,GameHouse,1998,24
+236,Gameloft,1999,0
+237,Ganbarion,1999,0
+238,Gearbox Software,1999,143
+239,Genius Sonority,2002,0
+240,Genki,1990,0
+241,Glu Mobile,2001,112
+242,Gogii Games,2006,144
+243,Good-Feel,2005,0
+244,Goodgame Studios,2009,146
+245,Granzella,2011,0
+246,Grasshopper Manufacture,1998,0
+247,Gravity,2000,0
+248,Gray Matter Studios,1993,21
+249,Gremlin Interactive,1984,148
+250,Grezzo,2006,0
+251,Grin,1997,0
+252,Grinding Gear Games,2006,0
+253,Griptonite Games,1994,151
+254,GSC Game World,1995,0
+255,Guerrilla Cambridge,1997,137
+256,Guerrilla Games,2000,0
+257,Gunfire Games,2014,43
+258,GungHo Online Entertainment,1998,0
+259,Gust,1993,0
+260,Haemimont Games,1997,0
+261,HAL Laboratory,1980,0
+262,Halfbrick,2001,155
+263,Halo Studios,2009,131
+264,Hanaho,1992,156
+265,h.a.n.d.,1993,0
+266,Hangar 13,2014,5
+267,Harebrained Schemes,2011,24
+268,Harmonix Music Systems,1995,105
+269,Hazelight Studios,2014,0
+270,Headstrong Games,2000,59
+271,Heartbeat,1992,0
+272,Heavy Iron Studios,1999,158
+273,HB Studios,2000,159
+274,Hello Games,2008,160
+275,HexaDrive,2007,0
+276,High Impact Games,2003,161
+277,High Moon Studios,2005,103
+278,High Voltage Software,1993,162
+279,Hothead Games,2006,163
+280,Housemarque,1995,0
+281,Hudson Soft,1973,0
+282,Human Entertainment,1983,0
+283,Human Head Studios,1997,164
+284,Humongous Entertainment,1992,165
+285,Hyperion Entertainment,1999,0
+286,Ice-Pick Lodge,2002,0
+287,id Software,1991,167
+288,Idea Factory,1994,0
+289,ILCA,2010,0
+290,Idol Minds,1997,168
+291,Imageepoch,2005,0
+292,Image & Form,1997,0
+293,Imagineer,1986,0
+294,Infinity Ward,2002,169
+295,Infocom,1979,105
+296,Incognito Entertainment,1999,16
+297,Incredible Technologies,1985,170
+298,indieszero,1997,0
+299,Innerloop Studios,1996,0
+300,Insomniac Games,1994,161
+301,Intelligent Systems,1986,0
+302,Interplay Entertainment,1983,172
+303,Inti Creates,1996,0
+304,Introversion Software,2002,59
+305,inXile Entertainment,2002,174
+306,IO Interactive,1998,0
+307,Ion Storm,1996,125
+308,Ion Storm Austin,1997,43
+309,Irem,1974,0
+310,Iron Galaxy Studios,2008,176
+311,Iron Lore Entertainment,2000,177
+312,Irrational Games,1996,178
+313,Ivory Tower,2007,0
+314,Jackbox Games,1989,176
+315,Jagex,2001,137
+316,Jaleco,1974,0
+317,Jam City,2007,21
+318,Japan Studio,1993,0
+319,Javaground,2001,179
+320,JOY Entertainment,2012,0
+321,Jupiter,1996,0
+322,JV Games,1999,182
+323,Kairosoft,1996,0
+324,Kalypso Media,2006,0
+325,Kaos Studios,2006,184
+326,Keen Software House,2010,0
+327,Kesmai,1981,185
+328,Kiloo Games,2000,0
+329,King,2003,0
+330,Klei Entertainment,2005,163
+331,Koei Tecmo Games (formerly Koei),1978,0
+332,KOG Studios,2000,0
+333,Kojima Productions,2005,0
+334,Konami,1969,0
+335,Kongzhong,2002,0
+336,Krome Studios,1999,155
+337,Krome Studios Melbourne,1988,68
+338,Kuju Entertainment,1998,191
+339,Kunos Simulazioni,2005,0
+340,Kush Games,1998,193
+341,Kuma Reality Games,2003,184
+342,Kylotonn,2002,0
+343,Larian Studios,1996,0
+344,Left Field Productions,1994,195
+345,Legacy Interactive,1998,21
+346,Legend Entertainment,1989,196
+347,Legendo Entertainment,2004,0
+348,Lesta Studio (formerly Wargaming Saint Petersburg),1991,0
+349,Level-5,1998,0
+350,Lift London,2012,59
+351,Limbic Entertainment,2002,0
+352,Lionhead Studios,1997,77
+353,Liquid Entertainment,1999,8
+354,Little Green Men Games,2006,0
+355,LK Avalon,1989,0
+356,Llamasoft,1982,200
+357,Linden Lab,1999,112
+358,Locomotive Games,1997,13
+359,London Studio,2002,59
+360,Looking Glass Studios,1990,105
+361,Love-de-Lic,1995,0
+362,LucasArts,1982,112
+363,Luma Arcade,2006,0
+364,Luxoflux,1998,20
+365,MachineGames,2009,0
+366,Magenta Software,1994,61
+367,MAGES.,2005,0
+368,Majesco Entertainment,1986,203
+369,Marvelous,1997,0
+370,Massive Entertainment,1997,0
+371,Masthead Studios,2005,0
+372,Matrix Software,1994,0
+373,Maxis,1987,107
+374,Mean Hamster Software,1985,205
+375,Media Molecule,2006,77
+376,Media.Vision,1993,0
+377,Mediatonic,2005,59
+378,MegaZebra,2009,0
+379,Mercury Steam,2002,0
+380,Metropolis Software,1992,0
+381,MicroProse Software,1982,73
+382,Microsoft Casual Games,2013,131
+383,Midway Games,1988,176
+384,Midway Studios – Newcastle,1996,208
+385,Might and Delight,2010,0
+386,miHoYo,2012,0
+387,Milestone,2003,0
+388,Milestone srl,1996,0
+389,Millennium Kitchen,1997,0
+390,Mimimi Games,2011,0
+391,Minakuchi Engineering,1984,0
+392,Mistwalker,2004,0
+393,Mitchell Corporation,1960,0
+394,MLB Advanced Media,2000,184
+395,Mode 7 Games,2005,213
+396,Mojang AB,2009,0
+397,Monolith Productions,1994,151
+398,Monolith Soft,1999,0
+399,Monster Games,1996,214
+400,Monte Cristo,1995,0
+401,Moonton,2015,0
+402,Moon Studios,2010,0
+403,Motion Twin,2001,0
+404,MTO,1996,0
+405,Mythic Entertainment,1995,216
+406,Nadeo,2000,0
+407,Namco Tales Studio,1986,0
+408,NanaOn-Sha,1993,0
+409,Nanobit,2008,0
+410,NAPS team,1993,0
+411,Natsume Atari,1987,0
+412,Natsume Inc.,1988,0
+413,NaturalMotion,2001,59
+414,Naughty Dog,1986,20
+415,NCSoft,1997,0
+416,NDOORS Corporation,1999,0
+417,Neko Entertainment,1998,0
+418,Nerve Software,1999,220
+419,NetDevil,1997,221
+420,NetDragon Websoft,1999,0
+421,NetEase,1997,0
+422,NetherRealm Studios,2010,176
+423,Neverland,1993,0
+424,Neversoft,1994,169
+425,New World Computing,1984,224
+426,New World Interactive,2010,225
+427,Nexon,2002,0
+428,Next Level Games,2002,163
+429,Niantic,2010,112
+430,Nibris,2000,0
+431,Nicalis,2007,228
+432,Night School Studio,2014,110
+433,Nihon Falcom,1981,0
+434,Nikita Online,1991,0
+435,Nimble Giant Entertainment,2002,0
+436,Ninjabee,2005,231
+437,Ninja Theory,2000,137
+438,Nintendo,1889,0
+439,Nintendo Cube,2000,0
+440,Nintendo Software Technology,1998,131
+441,Nippon Ichi Software,1991,0
+442,Nival,1996,0
+443,NMK,1985,0
+444,Nordeus,2009,0
+445,NovaLogic,1985,224
+446,Novarama,2003,0
+447,Now Production,1986,0
+448,Nude Maker,2002,0
+449,NuFX,1990,162
+450,n-Space,1994,236
+451,Obsidian Entertainment,2004,26
+452,Ocean Software,1983,237
+453,Oddworld Inhabitants,1994,238
+454,Omega Force,1997,0
+455,Origin Systems,1983,43
+456,OtherSide Entertainment,2013,239
+457,Outfit7,2010,0
+458,Outrage Entertainment,1996,241
+459,Out of the Park Developments,1999,0
+460,Overkill Software,2009,0
+461,Oxygen Studios,2006,91
+462,Page 44 Studios,1998,112
+463,Pangea Software,1987,43
+464,Paradigm Entertainment,1997,243
+465,People Can Fly,2002,0
+466,Project Sora,2009,0
+467,Purple Lamp Studios,2018,0
+468,Project Soul,1996,0
+469,Panther Games Pty Ltd,1985,0
+470,Paradox Development Studio,1995,0
+471,Parallax Software,1993,241
+472,Pandemic Studios,1998,21
+473,Pendulo Studios,1993,0
+474,Penguin Software,1978,245
+475,Perfect World,2004,0
+476,Petroglyph,2003,182
+477,Phantagram,1994,0
+478,Pipeworks Studios,1999,74
+479,Piranha Bytes,1997,0
+480,Piranha Games,2000,163
+481,Pivotal Games,2000,247
+482,Pixel Federation,2007,0
+483,Playdom,2009,112
+484,Playfish,2007,59
+485,PlayFirst,2004,112
+486,Playground Games,2009,248
+487,PlayStation Studios,2005,249
+488,PlatinumGames,2006,0
+489,Polyphony Digital,1998,0
+490,PopCap Games,2000,24
+491,PopTop Software,1993,250
+492,Press Play,2006,0
+493,Private Division,2017,184
+494,Psyonix,2001,103
+495,PUBG Studios,2009,0
+496,Punch Entertainment,2005,0
+497,Pyro Mobile,1996,0
+498,Q Entertainment,2003,0
+499,Q-Games,2001,0
+500,Quantic Dream,1997,0
+501,Quest Corporation,1988,0
+502,Quintet,1989,0
+503,Radical Entertainment,1991,0
+504,Rage Games,1992,61
+505,Rainbow Studios,1986,254
+506,Rare,1985,255
+507,Raven Software,1990,256
+508,RDI Video Systems,1982,30
+509,Ready at Dawn,2003,26
+510,Red Entertainment,1976,0
+511,Reality Pump Studios,1995,0
+512,Realtime Associates,1986,21
+513,Realtime Worlds,2002,257
+514,Rebel Wolves,2022,0
+515,Rebellion Developments,1992,258
+516,Rebellion Warwick,2013,65
+517,RedLynx,2000,0
+518,Red Thread Games,2012,0
+519,Red Storm Entertainment,1996,126
+520,RedTribe (Tribalant),2003,68
+521,Reflexive Entertainment,1997,259
+522,Relic Entertainment,1997,163
+523,Remedy Entertainment,1995,0
+524,Respawn Entertainment,2010,260
+525,Reto-Moto,2008,0
+526,Retro Studios,1998,43
+527,Revolution Software,1990,261
+528,Riot Games,2006,20
+529,Rising Star Games,2004,262
+530,Robomodo,2008,176
+531,Robot Entertainment,2009,143
+532,Rockstar GamesRockstar IndiaRockstar LeedsRockstar LincolnRockstar LondonRockstar New EnglandRockstar NorthRockstar San DiegoRockstar Toronto,1998,263
+533,Rockstar Dundee,2008,257
+534,Rocksteady Studios,2005,59
+535,Robinson Technologies,1989,0
+536,Romero Games,2015,0
+537,Rovio Entertainment,2003,0
+538,Runic Games,2008,24
+539,Running with Scissors,1997,266
+540,Saber Interactive,2001,267
+541,Sandlot,2001,0
+542,Sanzaru Games,2006,11
+543,Sir-Tech,1979,268
+544,Schell Games,2002,269
+545,SCS Software,1997,0
+546,Sega,1960,0
+547,Sensible Software,1986,137
+548,San Diego Studio,2001,103
+549,Santa Monica Studio,1999,21
+550,Studio Liverpool,1984,61
+551,Shaba Games,1997,112
+552,SingleTrac,1994,16
+553,Shengqu Games,1999,0
+554,Sherman3D,2003,0
+555,Shift Up,2013,0
+556,Shiro Games,2012,0
+557,Shin'en Multimedia,1999,0
+558,Sierra Entertainment,1979,271
+559,Silicon Knights,1992,272
+560,Silicon Studio,2000,0
+561,Simtex,1988,43
+562,skip Ltd.,2000,0
+563,SkyBox Labs,2011,78
+564,Slant Six Games,2005,163
+565,Sledgehammer Games,2009,11
+566,Snail,2000,0
+567,Snapshot Games,2013,0
+568,Slightly Mad Studios,2008,59
+569,Slipgate Ironworks,2017,0
+570,Slitherine Software,2000,275
+571,Smilegate,2002,0
+572,Smoking Gun Interactive,2007,0
+573,SNK,2001,0
+574,Sobee Studios,2000,0
+575,Snowblind Studios,1997,24
+576,Software 2000,1987,0
+577,Sony Interactive Entertainment,1994,278
+578,Sora Ltd.,2005,0
+579,Spellbound Entertainment,1994,0
+580,Spiders,2008,0
+581,Spike,1991,0
+582,Spike Chunsoft,2012,0
+583,Spil Games,2001,0
+584,Splash Damage,2001,59
+585,Sports Interactive,1994,59
+586,Sproing Interactive Media,2001,0
+587,Square Enix,1975,0
+588,Squad,2009,0
+589,Stainless Games,1993,281
+590,Stainless Steel Studios,1998,105
+591,Starbreeze Studios,1998,0
+592,Stardock,1991,282
+593,Sting Entertainment,1989,0
+594,Strategic Simulations,1979,283
+595,Stoic Studio,2011,43
+596,Strawdog Studios,2003,90
+597,Straylight Studios,2004,0
+598,Streamline Studios,2001,0
+599,Success,1978,0
+600,Sucker Punch Productions,1997,10
+601,Sumo Digital,2003,148
+602,Sunsoft,1978,286
+603,Supercell,2010,0
+604,Supermassive Games,2008,77
+605,Supergiant Games,2009,112
+606,SuperVillain Studios,2004,63
+607,Survios,2013,21
+608,Studio Wildcard,2014,151
+609,Swordfish Studios,2002,22
+610,Swingin' Ape Studios,2000,79
+611,StormRegion,2001,0
+612,Sunstorm Interactive,1995,287
+613,Syn Sophia,1995,0
+614,SystemSoft Beta,1999,0
+615,Taito,1953,0
+616,Tango Gameworks,2010,0
+617,Tag Games,2006,257
+618,TaleWorlds Entertainment,2005,0
+619,Tamsoft,1992,0
+620,T&E Soft,1982,0
+621,Tantalus Media,1994,68
+622,Tarsier Studios,2004,0
+623,Tate Multimedia,2002,0
+624,Team17,1990,291
+625,Team Asobi,2012,0
+626,Team Bondi,2003,292
+627,Team Ico,1997,0
+628,Team Ninja,1995,0
+629,Techland,1991,0
+630,Tecmo,1967,0
+631,Telltale Games,2004,294
+632,Tencent,1998,0
+633,Tencent Games,2003,0
+634,Ten Square Games,2011,296
+635,Tequila Works,2009,0
+636,Terminal Reality,1994,297
+637,Tetris Online,2006,298
+638,Teyon,2006,0
+639,Thatgamecompany,2006,20
+640,The Chinese Room,2007,64
+641,The Coalition,2010,0
+642,The Farm 51,2005,0
+643,The Initiative,2018,20
+644,THQ,1989,224
+645,THQ Nordic,2011,0
+646,Three Rings Design,2001,112
+647,Tilted Mill Entertainment,2002,300
+648,TimeGate Studios,1998,301
+649,TiMi Studios,2008,0
+650,Toaplan,1984,0
+651,Toby Fox,2015,0
+652,Toca Boca,2010,0
+653,ToeJam & Earl Productions,1989,112
+654,Tokyo RPG Factory,2014,0
+655,Toolworks,1980,5
+656,TopWare Interactive,1995,0
+657,Torpex Games,2005,10
+658,Torus Games,1994,303
+659,Tose,1979,0
+660,Toys for Bob,1989,5
+661,Trapdoor,2010,53
+662,Transmission Games,1996,68
+663,Traveller's Tales,1990,304
+664,Treyarch,1996,20
+665,Treasure,1992,0
+666,tri-Ace,1995,0
+667,tri-Crescendo,1999,0
+668,Trion Worlds,2006,96
+669,Tripwire Interactive,2005,305
+670,Triumph Studios,1997,0
+671,Turn 10 Studios,2001,131
+672,Turtle Rock Studios,2002,259
+673,Two Point Studios,2016,307
+674,Two Tribes,2000,0
+675,Typhoon Games (HK),2001,0
+676,Ubisoft,1986,0
+677,Ubisoft Blue Byte,1988,0
+678,Ubisoft Leamington,2002,65
+679,Ubisoft Reflections,1984,311
+680,UEP Systems,1985,0
+681,Ultimate Play the Game,1982,312
+682,Undead Labs,2009,24
+683,Underground Development,1994,11
+684,United Front Games,2006,163
+685,United Game Artists,1996,0
+686,Unity Technologies,2004,112
+687,Universomo,2002,0
+688,Unknown Worlds Entertainment,2001,112
+689,Valhalla Game Studios,2008,0
+690,Valve,1996,151
+691,Vanillaware,2002,0
+692,Vanpool,1999,0
+693,Velan Studios,2012,314
+694,VG Entertainment,2012,0
+695,Vic Tokai,1984,0
+696,Vicarious Visions,1990,316
+697,Vigil Games,2005,43
+698,Virtual Heroes,2004,72
+699,Virtuos,2004,0
+700,Visceral Games,1998,96
+701,Visual Concepts,1988,5
+702,Volition,1996,318
+703,Wahoo Studios,2001,231
+704,Warhorse Studios,2011,0
+705,Wargaming,1998,0
+706,"Wargaming Chicago-Baltimore (formerly Meyer/Glass Interactive, Day 1 Studios, and Wargaming West Corporation)",2001,176
+707,Wargaming Seattle,1998,131
+708,Warner Bros. Interactive Entertainment,1988,176
+709,WB Games Boston (formerly Turbine),1994,320
+710,WB Games - Avalanche (formerly Avalanche Software),1995,16
+711,Webfoot Technologies,1993,176
+712,WeMade,2000,0
+713,Westone Bit Entertainment,1986,0
+714,Westwood Studios,1985,182
+715,Wicked Workshop,2001,0
+716,Wideload Games,2003,176
+717,Wizet studio (Nexon development 1st division),1999,0
+718,Wolfire Games,2003,321
+719,World Forge,2004,0
+720,Xbox Game Studios,2002,131
+721,XPEC Entertainment,2000,0
+722,Yager Development,1999,0
+723,Yuke's,1993,0
+724,ZeniMax Online Studios,2007,73
+725,Zen Studios,2003,0
+726,Zipper Interactive,1995,131
+727,Zombie Studios,1994,24
+728,ZootFly,2002,0
+729,Zynga,2007,112

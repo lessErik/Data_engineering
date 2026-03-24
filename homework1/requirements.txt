@@ -1,0 +1,16 @@
+certifi
+charset-normalizer
+et-xmlfile
+idna
+kagglehub
+lxml
+numpy
+openpyxl
+pandas
+psycopg2-binary
+python-dateutil
+pytz
+requests
+six
+tzdata
+urllib3
