@@ -1,6 +1,6 @@
 # Steam Games ETL Pipeline & Data Warehouse (HW1)
 
-Tento projekt implementuje kompletný ETL (Extract, Transform, Load) proces na vybudovanie dátového skladu (Data Warehouse) zameraného na štatistiky videohier na platforme Steam. Zlučuje dáta o hrách, aktivite hráčov a vývojároch do analytickej Star Schémy.
+Tento projekt implementuje kompletný ETL (Extract, Transform, Load) proces na vybudovanie dátového skladu (Data Warehouse) zameraného na štatistiky videohier na platforme Steam. Zlučuje dáta o hrách, aktivite hráčov a vývojároch do analytickej Snowflake Schémy.
 
 ---
 
@@ -324,10 +324,14 @@ erDiagram
 | `country` | VARCHAR | — |
 
 ### Explanation of schema design decisions
-Zvolená bola **Star Schema s jedným normalizovaným Snowflake ramenom**. Faktová tabuľka (`fact_games`) je centrálnym prvkom. Dimenzia `dim_genres` je v konfigurácii Star Schema (priamo na fact tabuľke), zatiaľ čo `dim_developers` tvorí s `dim_locations` normalizované Snowflake rameno (`fact_games` → `dim_developers` → `dim_locations`). Toto rozhodnutie je pragmatické:
 
-- **Star rameno (`dim_genres`):** Žáner je atribút hry bez hierarchie — priame napojenie na faktovú tabuľku poskytuje optimálnu výkonnosť.
-- **Snowflake rameno (`dim_developers` + `dim_locations`):** Geografia (mesto, región, krajina) je prirodzene hierarchická a má väčší normalizačný potenciál. Vývojári sa často presťahujú, a oddelením `dim_locations` sa zabráňuje redundancii desiatkov identických lokácií opakujúcich sa v dimenzii vývojárov.
+Zvolená bola **Snowflake schema**. Faktová tabuľka (`fact_games`) predstavuje centrálny prvok modelu. Dimenzie `dim_genres` a `dim_developers` sú priamo napojené na faktovú tabuľku, pričom `dim_developers` je ďalej normalizovaná cez `dim_locations` (`fact_games` → `dim_developers` → `dim_locations`). Ide teda o čiastočne normalizovaný model v rámci Snowflake schémy.
+
+Toto rozhodnutie je pragmatické:
+
+- **`dim_genres`:** Žáner je jednoduchý atribút bez ďalšej hierarchie, preto jeho priame napojenie na faktovú tabuľku minimalizuje počet joinov a zlepšuje výkonnosť dotazov.
+
+- **`dim_developers` + `dim_locations`:** Geografické údaje (mesto, región, krajina) tvoria prirodzenú hierarchiu a sú vhodné na normalizáciu. Oddelením `dim_locations` sa znižuje redundancia dát a predchádza sa opakovaniu identických lokalít pri viacerých vývojároch.
 
 ### Justification of fact/dimension separation
 Oddelenie faktov a dimenzií je kľúčové z nasledujúcich dôvodov:
@@ -345,7 +349,8 @@ Pri vypracovaní projektu bol použitý model **Gemini 3 Pro**.
 * **Dataset selection:** Po asi 3 hodinách hľadania datasetov na tému videogamingu som sa rozhodol použiť AI, čo mi výrazne pomohlo k nájdeniu posledného datasetu pre tento projekt.
 * **Code generation:** AI model bol využitý na refaktorizáciu a konečnú úpravu kódu s cieľom zvýšiť jeho prehľadnosť a čitateľnosť. Celková logika transformácií a funkčné jadrá boli vytvorené mnou, pričom som vychádzal aj zo skriptov poskytnutých Ing. Pavlom Koupilom, Ph.D. Hlavný orchestrátor run_pipeline.py bol vygenerovaný umelou inteligenciou.
 * **Debugging:** AI model bol použitý aj pri debugovaní, keď boli zistené problémy s relatívnymi cestami k súborom - AI mi navrhlo riešenie.
-* **Documentation:** Využitie taktiež pri generovaní grafických diagramov v jazyku Mermaid (DAG a ER diagram).
+* **Documentation:** Využitie taktiež pri generovaní grafických diagramov v jazyku Mermaid (DAG a ER diagram) a niektorých častí dokumentácie.
+* **Comment generation** Využitie pri generácii popisu funkcií v podobe komentárov.
 
 ### Critical reflection
-AI mi pomohlo urychliť prácu na tejto domácej úlohe pri tvorbe README.md dokumentu, avšak nespoľahlivo mi generovalo fakty, aj keď mu boli poskytnúté. Ďalší problém nastal pri hľadaní datasetu, keď ma buď odkazal na neplatný link, alebo odporučil mi dataset, v ktorom jeho navrhované stĺpce koniec koncov neboli.To viedlo k tomu, že táto časť úlohy mi teda v konečnom dôsledku trvala najdlhšie. Pri refaktorizácii nastal problém pri prepisovaní ciest cieľových súborov. Nakoniec som tento problém s cestami vyriešil sám použitím modulu os.
+AI mi pomohlo urychliť prácu na tejto domácej úlohe pri tvorbe README.md dokumentu, avšak nespoľahlivo mi generovalo fakty, aj keď mu boli poskytnúté. Ďalší problém nastal pri hľadaní datasetu, keď ma buď odkazal na neplatný link, alebo odporučil mi dataset, v ktorom jeho navrhované stĺpce koniec koncov neboli.To viedlo k tomu, že táto časť úlohy mi teda v konečnom dôsledku trvala najdlhšie. Pri refaktorizácii nastal problém pri prepisovaní ciest cieľových súborov. Nakoniec som tento problém s cestami vyriešil sám použitím modulu os. Na záver som mal problém pri použití AI v dokumentácii. Problémom bolo, že mi boli generované nesprávne číselné hodnoty počtu riadkov. To som následne musel opraviť manuálne.
