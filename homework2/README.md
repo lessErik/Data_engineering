@@ -207,8 +207,6 @@ To **remove everything** (including data):
 docker compose down -v
 ```
 
-5. **Start Airflow** and enable the DAG `dag_lessoe_games` in the UI.
-
 ---
 
 ## Script Description
