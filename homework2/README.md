@@ -173,7 +173,7 @@ KAGGLE_USERNAME=your_username
 KAGGLE_KEY=your_api_key
 ```
 
-Nahraď `your_username` a `your_api_key` svojimi údajmi zo [Kaggle Account Settings](https://www.kaggle.com/settings/account).
+Replace `your_username` and `your_api_key` with your details from [Kaggle Account Settings](https://www.kaggle.com/settings/account).
 
 ### Running the DAG
 
@@ -206,8 +206,6 @@ To **remove everything** (including data):
 ```
 docker compose down -v
 ```
-
-5. **Start Airflow** and enable the DAG `dag_lessoe_games` in the UI.
 
 ---
 
