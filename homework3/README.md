@@ -95,7 +95,7 @@ python .\implementation\export_from_db.py .\my_export.csv
 ### 6. Generate the RDF Data Cube
 
 ```cmd
-python .\implementation\cube_dataset.py .\dataset.csv .\output.ttl
+python .\implementation\create_cube.py .\dataset.csv .\output.ttl
 ```
 
 This creates the final Turtle file `output.ttl`.
@@ -132,6 +132,7 @@ The query joins these tables:
 Current exported columns:
 
 - `steam_id`
+- `genre_id`
 - `genre_name`
 - `is_free`
 - `ccu`
@@ -147,19 +148,19 @@ Output:
 
 - `dataset.csv` by default, or a custom CSV path if provided as a command-line argument
 
-### `implementation/cube_dataset.py`
+### `implementation/create_cube.py`
 
 This script reads the exported CSV file and creates an RDF Data Cube in Turtle format.
 
 What it does:
 
-- In [prepare_cube_data()](implementation/cube_dataset.py), the script first groups the raw CSV rows by the selected cube dimensions, `is_free` and `genre_name`, and sums the `ccu` values. This makes the observations unique and avoids duplicate combinations of dimensions.
-- In [create_concept_schemes()](implementation/cube_dataset.py), it creates the SKOS concept schemes that act as code lists for the dimensions. In my case, there is one scheme for free status and one scheme for genres.
-- In [create_concepts()](implementation/cube_dataset.py), it creates the individual SKOS concepts for the actual dimension values from the data. So this is where values like `true`, `false`, or specific genres are turned into reusable RDF resources with labels.
-- In [create_dimensions()](implementation/cube_dataset.py), it defines the cube dimensions themselves. In [create_measures()](implementation/cube_dataset.py), it defines the numeric measure `concurrent_users`, which is interpreted in the final cube as total concurrent users for each dimension combination. In [create_structure()](implementation/cube_dataset.py), it puts these pieces together into a `qb:DataStructureDefinition` and also adds the slice key and SDMX unit attribute.
-- In [create_dataset()](implementation/cube_dataset.py), it creates the main `qb:DataSet` resource and adds metadata such as title, publisher, dates, license, and the unit of measure.
-- In [create_observations()](implementation/cube_dataset.py), it creates one RDF observation for each aggregated row and connects it to the dataset, dimension values, and measured value.
-- In [create_slice()](implementation/cube_dataset.py), it creates a `qb:Slice` for the subset of free games. The slice stores the fixed value of the `is_free` dimension and links all matching observations.
+- In [prepare_cube_data()](implementation/create_cube.py), the script first groups the raw CSV rows by the selected cube dimensions, `is_free`, `genre_name`, and `genre_id`, and sums the `ccu` values. This makes the observations unique and avoids duplicate combinations of dimensions.
+- In [create_concept_schemes()](implementation/create_cube.py), it creates the SKOS concept schemes that act as code lists for the dimensions. In my case, there is one scheme for free status and one scheme for genres.
+- In [create_concepts()](implementation/create_cube.py), it creates the individual SKOS concepts for the actual dimension values from the data. So this is where values like `true`, `false`, or specific genres are turned into reusable RDF resources with labels.
+- In [create_dimensions()](implementation/create_cube.py), it defines the cube dimensions themselves. In [create_measures()](implementation/create_cube.py), it defines the numeric measure `concurrent_users`, which is interpreted in the final cube as total concurrent users for each dimension combination. In [create_structure()](implementation/create_cube.py), it puts these pieces together into a `qb:DataStructureDefinition` and also adds the slice key and SDMX unit attribute.
+- In [create_dataset()](implementation/create_cube.py), it creates the main `qb:DataSet` resource and adds metadata such as title, publisher, dates, license, and the unit of measure.
+- In [create_observations()](implementation/create_cube.py), it creates one RDF observation for each aggregated row and connects it to the dataset, dimension values, and measured value.
+- In [create_slice()](implementation/create_cube.py), it creates a `qb:Slice` for the subset of free games. The slice stores the fixed value of the `is_free` dimension and links all matching observations.
 - The script also uses SDMX concepts to make the cube a bit more interoperable. The measure is linked to `sdmx-measure:obsValue`, and the dataset includes `sdmx-attribute:unitMeasure` to describe what kind of value is being measured.
 
 Input:
@@ -173,7 +174,7 @@ Output:
 Usage:
 
 ```cmd
-python .\implementation\cube_dataset.py .\dataset.csv .\output.ttl
+python .\implementation\create_cube.py .\dataset.csv .\output.ttl
 ```
 
 ## Data Model
@@ -188,7 +189,7 @@ In this homework I implemented one `qb:Slice` for free games.
 
 The idea is simple: one dimension is fixed, and the rest can still vary. In my case, the fixed dimension is `is_free = true`, so the slice contains only observations for free games. Inside this slice, the genre is still different from one observation to another.
 
-I create the slice structure in [create_structure()](implementation/cube_dataset.py) using a `qb:SliceKey`, and then I create the actual slice in [create_slice()](implementation/cube_dataset.py). The slice is connected to the dataset, it stores the fixed value of the `is_free` dimension, and it links all matching observations with `qb:observation`.
+I create the slice structure in [create_structure()](implementation/create_cube.py) using a `qb:SliceKey`, and then I create the actual slice in [create_slice()](implementation/create_cube.py). The slice is connected to the dataset, it stores the fixed value of the `is_free` dimension, and it links all matching observations with `qb:observation`.
 
 So in practice, this slice can be read as: "show me only the part of the cube for free games, while still keeping the genre dimension inside that subset."
 

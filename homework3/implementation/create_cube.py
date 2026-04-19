@@ -54,7 +54,7 @@ def prepare_cube_data(data: pd.DataFrame) -> pd.DataFrame:
         prepared["ccu"] = pd.to_numeric(prepared["ccu"], errors="coerce").fillna(0).astype(int)
 
         prepared = (
-            prepared.groupby(["is_free", "genre_name"], as_index=False)["ccu"]
+            prepared.groupby(["is_free", "genre_name", "genre_id"], as_index=False)["ccu"]
             .sum()
             .rename(columns={"ccu": "ccu"})
         )
@@ -93,6 +93,7 @@ def as_data_cube(data: pd.DataFrame) -> Graph:
         result.bind("qudt-unit", QUDT_UNIT)
 
         create_concept_schemes(result)
+        create_concept_classes(result)
         create_concepts(result, data)
         dimensions = create_dimensions(result)
         measures = create_measures(result)
@@ -111,13 +112,46 @@ def create_concept_schemes(collector: Graph) -> None:
     try:
         free_status_scheme = NSR.freeStatusScheme
         collector.add((free_status_scheme, RDF.type, SKOS.ConceptScheme))
-        collector.add((free_status_scheme, SKOS.prefLabel, Literal("Free status code list", lang="en")))
+        collector.add((free_status_scheme, RDFS.label, Literal("Stav spoplatnenia", lang="sk")))
+        collector.add((free_status_scheme, RDFS.label, Literal("Free status state", lang="en")))
+        collector.add((free_status_scheme, SKOS.prefLabel, Literal("Stav spoplatnenia", lang="sk")))
+        collector.add((free_status_scheme, SKOS.prefLabel, Literal("Free status state", lang="en")))
+        collector.add((free_status_scheme, SKOS.note, Literal("This code list provides concepts for whether a game is free or paid.", lang="en")))
+        collector.add((free_status_scheme, RDFS.seeAlso, NS.FreeStatusConcept))
 
         genre_scheme = NSR.genreScheme
         collector.add((genre_scheme, RDF.type, SKOS.ConceptScheme))
-        collector.add((genre_scheme, SKOS.prefLabel, Literal("Genre code list", lang="en")))
+        collector.add((genre_scheme, RDFS.label, Literal("Žánre", lang="sk")))
+        collector.add((genre_scheme, RDFS.label, Literal("Genres", lang="en")))
+        collector.add((genre_scheme, SKOS.prefLabel, Literal("Žánre", lang="sk")))
+        collector.add((genre_scheme, SKOS.prefLabel, Literal("Genres", lang="en")))
+        collector.add((genre_scheme, SKOS.note, Literal("This code list provides concepts for the primary game genres used in the cube.", lang="en")))
+        collector.add((genre_scheme, RDFS.seeAlso, NS.GenreConcept))
     except Exception as e:
         logging.error(f"Error creating concept schemes: {e}")
+
+
+def create_concept_classes(collector: Graph) -> None:
+    try:
+        free_status_class = NS.FreeStatusConcept
+        collector.add((free_status_class, RDF.type, RDFS.Class))
+        collector.add((free_status_class, RDF.type, OWL.Class))
+        collector.add((free_status_class, RDFS.subClassOf, SKOS.Concept))
+        collector.add((free_status_class, RDFS.label, Literal("Stav spoplatnenia", lang="sk")))
+        collector.add((free_status_class, RDFS.label, Literal("Free status", lang="en")))
+        collector.add((free_status_class, SKOS.prefLabel, Literal("Stav spoplatnenia", lang="sk")))
+        collector.add((free_status_class, SKOS.prefLabel, Literal("Free status", lang="en")))
+
+        genre_class = NS.GenreConcept
+        collector.add((genre_class, RDF.type, RDFS.Class))
+        collector.add((genre_class, RDF.type, OWL.Class))
+        collector.add((genre_class, RDFS.subClassOf, SKOS.Concept))
+        collector.add((genre_class, RDFS.label, Literal("Žánre", lang="sk")))
+        collector.add((genre_class, RDFS.label, Literal("Genres", lang="en")))
+        collector.add((genre_class, SKOS.prefLabel, Literal("Žánre", lang="sk")))
+        collector.add((genre_class, SKOS.prefLabel, Literal("Genres", lang="en")))
+    except Exception as e:
+        logging.error(f"Error creating concept classes: {e}")
     
 def create_concepts(collector: Graph, data: pd.DataFrame) -> None:
     """
@@ -138,15 +172,18 @@ def create_concepts(collector: Graph, data: pd.DataFrame) -> None:
             free_status_label = "Free" if free_status_value.lower() == "true" else "Paid"
 
             collector.add((free_status_concept, RDF.type, SKOS.Concept))
+            collector.add((free_status_concept, RDF.type, NS.FreeStatusConcept))
             collector.add((free_status_concept, SKOS.topConceptOf, NSR.freeStatusScheme))
             collector.add((free_status_concept, SKOS.prefLabel, Literal(free_status_label, lang="en")))
             collector.add((free_status_concept, SKOS.inScheme, NSR.freeStatusScheme))
 
         # Create resources for genres
-        genres = data[["genre_name"]].drop_duplicates().reset_index(drop=True)
+
+        genres = data.drop_duplicates(subset=["genre_name"])[["genre_name", "genre_id"]]
         for _, genre_row in genres.iterrows():
-            genre_concept = NSR[f"genre/{slugify(genre_row['genre_name'])}"]
+            genre_concept = NSR[f"genre/{genre_row['genre_id']}"]
             collector.add((genre_concept, RDF.type, SKOS.Concept))
+            collector.add((genre_concept, RDF.type, NS.GenreConcept))
             collector.add((genre_concept, SKOS.topConceptOf, NSR.genreScheme))
             collector.add((genre_concept, SKOS.prefLabel, Literal(genre_row["genre_name"], lang="en")))
             collector.add((genre_concept, SKOS.inScheme, NSR.genreScheme))
@@ -168,16 +205,16 @@ def create_dimensions(collector: Graph) -> list:
         is_free = NS.is_free
         collector.add((is_free, RDF.type, RDFS.Property))
         collector.add((is_free, RDF.type, QB.DimensionProperty))
-        collector.add((is_free, RDFS.label, Literal("Je zadarmo", lang="sk")))
+        collector.add((is_free, RDFS.label, Literal("Stav spoplatnenia", lang="sk")))
         collector.add((is_free, RDFS.label, Literal("Free status", lang="en")))
-        collector.add((is_free, RDFS.range, SKOS.Concept))
+        collector.add((is_free, RDFS.range, NS.FreeStatusConcept))
         collector.add((is_free, QB.codeList, NSR.freeStatusScheme))
         genre = NS.genre
         collector.add((genre, RDF.type, RDFS.Property))
         collector.add((genre, RDF.type, QB.DimensionProperty))
         collector.add((genre, RDFS.label, Literal("Žáner", lang="sk")))
         collector.add((genre, RDFS.label, Literal("Genre", lang="en")))
-        collector.add((genre, RDFS.range, SKOS.Concept))
+        collector.add((genre, RDFS.range, NS.GenreConcept))
         collector.add((genre, QB.codeList, NSR.genreScheme))
 
         return [is_free, genre]
@@ -268,7 +305,7 @@ def create_dataset(collector: Graph, structure: BNode) -> BNode:
         collector.add((dataset, QB.structure, structure))
         collector.add((dataset, DCTERMS.publisher, Literal("Erik Leššo", lang="sk")))
         collector.add((dataset, DCTERMS.issued, Literal("2026-04-18", datatype=XSD.date)))
-        collector.add((dataset, DCTERMS.modified, Literal("2026-04-18", datatype=XSD.date)))
+        collector.add((dataset, DCTERMS.modified, Literal("2026-04-19", datatype=XSD.date)))
         collector.add((dataset, DCTERMS.title, Literal("Štatistiky hier", lang="sk")))
         collector.add((dataset, DCTERMS.title, Literal("Game statistics Data Cube", lang="en")))
         collector.add((dataset, DCTERMS.license, URIRef("https://gitlab.mff.cuni.cz/teaching/ndbi046/2025-26/erik-lesso/-/blob/main/homework3/LICENSE")))
@@ -299,7 +336,7 @@ def create_observations(collector: Graph, dataset: BNode, data: pd.DataFrame) ->
             collector.add((resource, NS.is_free, free_status_resource))
 
             # Dimension: Genre
-            genre_resource = NSR[f"genre/{slugify(row['genre_name'])}"]
+            genre_resource = NSR[f"genre/{row['genre_id']}"]
             collector.add((resource, NS.genre, genre_resource))
             
             # Measures

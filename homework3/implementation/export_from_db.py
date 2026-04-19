@@ -68,6 +68,7 @@ def main(output_file: str = "dataset.csv") -> None:
         sql_query = '''
             SELECT
                 f.steam_id,
+                g.genre_id,
                 g.genre_name,
                 f.is_free,
                 f.ccu
